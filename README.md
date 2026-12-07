@@ -1,3 +1,13 @@
+# NERTZ Metal — Agent Architecture Lab
+
+> Historical AI-agent architecture, market analysis and observability research.
+
+**Current disposition:** controlled architecture source, not the authoritative execution baseline. See [Pre-production source contract](PREPROD_SOURCE_CONTRACT.md). The original hackathon description below is retained as historical context; it is not proof of a currently deployed cloud service or a validated trading edge.
+
+---
+
+## Original project documentation
+
 # NertzMetalEngine (Nertzh)
 
 **An AI-powered autopilot trading agent for crypto markets, built on Alibaba Cloud (Qwen Cloud) and Bybit V5 API.**
